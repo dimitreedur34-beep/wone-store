@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WONE ™ | VESTUÁRIO</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Wone Store - Vestuário. Elevate your lifestyle with premium streetwear.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="inner-page">
+
+    <!-- Announcement Bar -->
+    <div class="announcement-bar" id="announcement">
+        <p>FRETE GRÁTIS PARA TODO O BRASIL EM COMPRAS ACIMA DE R$ 499</p>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <!-- Mobile Menu Toggle -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir Menu">
+                <span></span>
+                <span></span>
+            </button>
+
+            <!-- Navigation Links (Desktop) -->
+            <nav class="nav-links desktop-nav">
+                <a href="index.html#shop">SHOP ALL</a>
+                <a href="vestuario.html" class="active">VESTUÁRIO</a>
+                <a href="index.html#special">PROJETOS ESPECIAIS</a>
+            </nav>
+
+            <!-- Logo -->
+            <div class="logo">
+                <a href="index.html">WONE ™</a>
+            </div>
+
+            <!-- Utility Links -->
+            <div class="nav-utilities">
+                <a href="#search" class="hidden-mobile">BUSCAR</a>
+                <a href="#account" class="hidden-mobile" id="loginLinkDesktop">LOGIN</a>
+                <a href="#" class="cart-link" id="cartToggleDesktop">CART (<span class="cart-badge">0</span>)</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobileMenu">
+        <nav class="mobile-nav-links">
+            <a href="index.html#shop">SHOP ALL</a>
+            <a href="vestuario.html">VESTUÁRIO</a>
+            <a href="index.html#special">PROJETOS ESPECIAIS</a>
+            <a href="#account" id="loginLinkMobile">LOGIN</a>
+            <a href="#" class="cart-link-mobile" id="cartToggleMobile">CART (<span class="cart-badge">0</span>)</a>
+        </nav>
+    </div>
+
+    <main class="page-content">
+        <div class="page-header">
+            <h1>VESTUÁRIO</h1>
+            <p>Descubra nossa seleção premium de camisetas e bermudas.</p>
+        </div>
+
+        <section class="tabs-section">
+            <div class="tabs-header">
+                <button class="tab-btn active" data-tab="camisetas">CAMISETAS</button>
+                <button class="tab-btn" data-tab="bermudas">BERMUDAS</button>
+            </div>
+
+            <!-- Tab: Camisetas -->
+            <div class="tab-content active" id="camisetas">
+                <div class="product-grid">
+                    <!-- Product 1 -->
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="images/product1.png" alt="Wone Heavy T-Shirt Black" class="product-img">
+                            <button class="add-to-cart-btn" data-id="p1" data-name="WONE HEAVY T-SHIRT BLACK" data-price="229.00" data-img="images/product1.png">+</button>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">WONE HEAVY T-SHIRT BLACK</h3>
+                            <p class="product-price">R$ 229,00</p>
+                        </div>
+                    </div>
+                    <!-- Product 3 - New Polo Knit -->
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="images/wone_product_3.png" alt="Wone Polo Knit Trio" class="product-img">
+                            <button class="add-to-cart-btn" data-id="p3" data-name="WONE POLO KNIT TRIO" data-price="289.00" data-img="images/wone_product_3.png">+</button>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">WONE POLO KNIT TRIO</h3>
+                            <p class="product-price">R$ 289,00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab: Bermudas -->
+            <div class="tab-content" id="bermudas">
+                <div class="product-grid">
+                    <!-- Product 2 -->
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="images/product2.png" alt="Wone Cargo Pants Charcoal" class="product-img">
+                            <button class="add-to-cart-btn" data-id="p2" data-name="WONE CARGO PANTS CHARCOAL" data-price="449.00" data-img="images/product2.png">+</button>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">WONE CARGO PANTS CHARCOAL</h3>
+                            <p class="product-price">R$ 449,00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-column brand-col">
+                <h2 class="footer-logo">WONE ™</h2>
+                <p>São Paulo, SP - Brasil.</p>
+            </div>
+            
+            <div class="footer-column">
+                <h4>SUPORTE</h4>
+                <a href="#faq">FAQ</a>
+                <a href="#shipping">Envios e Entregas</a>
+                <a href="#returns">Trocas e Devoluções</a>
+                <a href="#contact">Contato</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>SOCIAL</h4>
+                <a href="#instagram">Instagram</a>
+                <a href="#tiktok">TikTok</a>
+                <a href="#youtube">YouTube</a>
+            </div>
+
+            <div class="footer-column newsletter">
+                <h4>NEWSLETTER</h4>
+                <p>Cadastre-se para receber novidades e acesso antecipado aos nossos drops.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Seu endereço de e-mail" required>
+                    <button type="submit">ASSINAR</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 WONE STORE. TODOS OS DIREITOS RESERVADOS.</p>
+            <div class="legal-links">
+                <a href="#privacy">Política de Privacidade</a>
+                <a href="#terms">Termos de Serviço</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Onboarding Modal -->
+    <div class="modal-overlay" id="onboardingModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <h2 class="modal-title">BEM-VINDO À WONE</h2>
+            <p class="modal-subtitle">Para uma experiência personalizada, preencha seus dados abaixo.</p>
+            <form id="onboardingForm" class="modal-form">
+                <div class="form-group">
+                    <input type="text" id="woneName" placeholder="Nome" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="woneSurname" placeholder="Sobrenome" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" id="wonePhone" placeholder="Celular" required maxlength="15">
+                </div>
+                <div class="form-group">
+                    <input type="email" id="woneEmail" placeholder="E-mail" required>
+                </div>
+                <button type="submit" class="btn btn-primary w-100">CADASTRAR E ENTRAR</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Cart Drawer -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h2 id="cartGreeting">Olá, seu carrinho está pronto!</h2>
+            <button class="cart-close" id="cartClose">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItemsContainer">
+            <!-- Cart items will be injected here -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-subtotal">
+                <span>SUBTOTAL</span>
+                <span id="cartSubtotalValue">R$ 0,00</span>
+            </div>
+            <button class="btn btn-primary w-100">FINALIZAR COMPRA</button>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/app.js"></script>
+</body>
+</html>
